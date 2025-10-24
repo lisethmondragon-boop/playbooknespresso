@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Información para posicionar con IA</title>
+<style>
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+
+  header {
+    text-align: center;
+    padding: 40px 20px 10px 20px;
+  }
+
+  h1 {
+    color: #8c6b35;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0;
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 10px;
+  }
+
+  .tab-button {
+    background-color: #d4b36f;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: bold;
+  }
+
+  .tab-button:hover {
+    background-color: #b89555;
+    transform: scale(1.05);
+  }
+
+  .tab-button.active {
+    background-color: #8c6b35;
+  }
+
+  .tab-content {
+    display: none;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+
+  .tab-content.active {
+    display: flex;
+    flex-wrap: wrap;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .tab-content img {
+    width: 100%;
+    max-width: 450px;
+    object-fit: cover;
+  }
+
+  .text-block {
+    flex: 1;
+    padding: 30px;
+  }
+
+  h2 {
+    color: #8c6b35;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+  }
+
+  ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .tab-content {
+      flex-direction: column;
+    }
+    .tab-content img {
+      width: 100%;
+      border-radius: 20px 20px 0 0;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Información para posicionar con IA</h1>
+</header>
+
+<div class="tabs">
+  <button class="tab-button active" data-tab="tab-1">1. Objetivo del contenido</button>
+  <button class="tab-button" data-tab="tab-2">2. Formato ideal</button>
+  <button class="tab-button" data-tab="tab-3">3. Optimización IA</button>
+  <button class="tab-button" data-tab="tab-4">4. Experiencia humana</button>
+  <button class="tab-button" data-tab="tab-5">5. Datos locales</button>
+  <button class="tab-button" data-tab="tab-6">6. Distribución</button>
+</div>
+
+<div class="tab-content active" id="tab-1">
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Objetivo del contenido - Estrategia de marketing y metas">
+  <div class="text-block">
+    <h2>1. Objetivo del contenido</h2>
+    <ul>
+      <li>Define la intención principal: informar, inspirar, enseñar o convertir.</li>
+      <li>Incluye la palabra clave en el título, la introducción y un subtítulo.</li>
+      <li>Utiliza lenguaje natural que responda a preguntas reales del usuario.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-content" id="tab-2">
+  <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=900&q=80" alt="Formato ideal - Maqueta moderna de diseño web en laptop y tablet">
+  <div class="text-block">
+    <h2>2. Formato ideal</h2>
+    <ul>
+      <li>Organiza la información en bloques claros, listados y ejemplos visuales.</li>
+      <li>Usa subtítulos jerárquicos (H2, H3) para mejorar el escaneo del texto.</li>
+      <li>Apoya el contenido con imágenes descriptivas o datos concretos.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-content" id="tab-3">
+  <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="Optimización IA - Datos y algoritmos de búsqueda">
+  <div class="text-block">
+    <h2>3. Optimización para IA y SEO</h2>
+    <ul>
+      <li>Incorpora palabras clave semánticas relacionadas para IA search visibility.</li>
+      <li>Evita frases redundantes o automatizadas: prioriza naturalidad y contexto.</li>
+      <li>Agrega ejemplos o casos reales que aporten profundidad.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-content" id="tab-4">
+  <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="Experiencia humana - Trabajo en equipo y empatía">
+  <div class="text-block">
+    <h2>4. Experiencia humana</h2>
+    <ul>
+      <li>Incluye opiniones o historias breves que aporten autenticidad.</li>
+      <li>Humaniza el contenido: muestra tono cercano y coherente con la marca.</li>
+      <li>Refuerza la confianza con datos verificados o enlaces oficiales.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-content" id="tab-5">
+  <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=900&q=80" alt="Datos y contexto local - Mapa con pines de ubicación">
+  <div class="text-block">
+    <h2>5. Datos y contexto local</h2>
+    <ul>
+      <li>Si el servicio o producto es local, menciona el país o la ciudad.</li>
+      <li>Usa expresiones propias del mercado objetivo, como “Nespresso México”.</li>
+      <li>Incluye datos actualizados sobre normativas o precios locales.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tab-content" id="tab-6">
+  <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=900&q=80" alt="Distribución y mantenimiento - Estrategia digital">
+  <div class="text-block">
+    <h2>6. Distribución y mantenimiento</h2>
+    <ul>
+      <li>Actualiza los contenidos cada 3 a 6 meses con nuevas fuentes.</li>
+      <li>Adapta versiones del contenido para LinkedIn, blog o intranet.</li>
+      <li>Evalúa la visibilidad con herramientas SEO e IA search rank.</li>
+      <li>Monitorea la presencia de marca y ajusta el formato según rendimiento.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll(".tab-button");
+  const contents = document.querySelectorAll(".tab-content");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const tabId = btn.dataset.tab;
+      buttons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      contents.forEach(content => {
+        if (content.id === tabId) {
+          content.classList.add("active");
+        } else {
+          content.classList.remove("active");
+        }
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
+
+
+
